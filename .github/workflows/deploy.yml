@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 env:
-  AWS_REGION: ap-south-1
+  AWS_REGION: us-east-1
   ECR_REPOSITORY: deep-research        
   CONTAINER_NAME: deep-container
   INSTANCE_TYPE: t2.micro
