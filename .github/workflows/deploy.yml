@@ -17,7 +17,7 @@ env:
   CONTAINER_NAME: deep-container
   INSTANCE_TYPE: t2.micro
   AMI_ID: ami-0c398cb65a93047f2
-  KEY_NAME: calsi-key
+  KEY_NAME: calsi-key.pem
   INSTANCE_NAME: deep-research
   SECURITY_GROUP_NAME: launch-wizard-10
   SECURITY_GROUP_DESCRIPTION: "launch-wizard-10 created via GitHub Actions"
