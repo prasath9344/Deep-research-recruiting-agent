@@ -1,0 +1,1898 @@
+[
+  {
+    "id": "cand_001",
+    "name": "Cameron Kim",
+    "headline": "Design Lead",
+    "location": "San Francisco, CA",
+    "years_experience": 13,
+    "industries": [
+      "Fintech",
+      "E-commerce"
+    ],
+    "companies": [
+      "FinPay",
+      "MarketHub",
+      "ShipRight",
+      "AcmeCloud"
+    ],
+    "skills": [
+      "Information Architecture",
+      "Component Libraries",
+      "Web Design",
+      "Figma",
+      "Growth",
+      "Wireframing",
+      "Qualitative Research",
+      "User Research",
+      "Design Systems"
+    ],
+    "resume_text": "Cameron Kim \u2014 Design Lead (13+ years)\nSummary:\nProduct-focused designer with experience in Fintech, E-commerce. Skilled in Information Architecture, Component Libraries, Web Design, Figma, Growth, Wireframing.\nExperience:\n- FinPay: Design Lead (3 yrs)\n  \u2022 Built and scaled a design system across 9 teams; improved consistency and velocity.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n- MarketHub: Design Lead (3 yrs)\n  \u2022 Built and scaled a design system across 10 teams; improved consistency and velocity.\n  \u2022 Designed API documentation UX for consumer customers; reduced time-to-task by 38%.\n- ShipRight: Design Lead (3 yrs)\n  \u2022 Built and scaled a component library across 5 teams; improved consistency and velocity.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\nSkills:\nInformation Architecture, Component Libraries, Web Design, Figma, Growth, Wireframing, Qualitative Research, User Research, Design Systems"
+  },
+  {
+    "id": "cand_002",
+    "name": "Reese Garcia",
+    "headline": "Senior Product Designer",
+    "location": "Remote, US",
+    "years_experience": 14,
+    "industries": [
+      "Cybersecurity",
+      "Enterprise SaaS"
+    ],
+    "companies": [
+      "ShopCart",
+      "ClinicOS",
+      "DevForge",
+      "HealthBridge"
+    ],
+    "skills": [
+      "Figma",
+      "Web Design",
+      "Design Ops",
+      "React",
+      "Wireframing",
+      "Workshop Leadership",
+      "HTML/CSS",
+      "Design Systems",
+      "Service Design",
+      "Product Strategy",
+      "B2C",
+      "Stakeholder Management",
+      "Usability Testing"
+    ],
+    "resume_text": "Reese Garcia \u2014 Senior Product Designer (14+ years)\nSummary:\nProduct-focused designer with experience in Cybersecurity, Enterprise SaaS. Skilled in Figma, Web Design, Design Ops, React, Wireframing, Workshop Leadership.\nExperience:\n- ShopCart: Senior Product Designer (3 yrs)\n  \u2022 Conducted heuristic evaluation with 18 users; translated insights into IA and interaction flows.\n  \u2022 Designed enterprise search for SMB customers; reduced time-to-task by 24%.\n- ClinicOS: Senior Product Designer (1 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n- DevForge: Senior Product Designer (1 yrs)\n  \u2022 Built and scaled a design system across 4 teams; improved consistency and velocity.\n  \u2022 Built and scaled a design system across 4 teams; improved consistency and velocity.\nSkills:\nFigma, Web Design, Design Ops, React, Wireframing, Workshop Leadership, HTML/CSS, Design Systems, Service Design, Product Strategy, B2C, Stakeholder Management, Usability Testing"
+  },
+  {
+    "id": "cand_003",
+    "name": "Emerson Davis",
+    "headline": "Staff Product Designer",
+    "location": "New York, NY",
+    "years_experience": 4,
+    "industries": [
+      "Marketplace",
+      "Edtech"
+    ],
+    "companies": [
+      "HealthBridge",
+      "WorkFlowPro",
+      "MarketHub",
+      "AcmeCloud"
+    ],
+    "skills": [
+      "Figma",
+      "Qualitative Research",
+      "0\u21921",
+      "Quantitative Research",
+      "Accessibility",
+      "User Research",
+      "B2B SaaS",
+      "Usability Testing",
+      "Component Libraries",
+      "WCAG",
+      "Prototyping",
+      "Wireframing",
+      "B2C",
+      "Growth",
+      "Design Systems"
+    ],
+    "resume_text": "Emerson Davis \u2014 Staff Product Designer (4+ years)\nSummary:\nProduct-focused designer with experience in Marketplace, Edtech. Skilled in Figma, Qualitative Research, 0\u21921, Quantitative Research, Accessibility, User Research.\nExperience:\n- HealthBridge: Staff Product Designer (3 yrs)\n  \u2022 Designed checkout experience for SMB customers; reduced time-to-task by 22%.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 7 weeks.\n- WorkFlowPro: Staff Product Designer (3 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n- MarketHub: Staff Product Designer (1 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 4 weeks.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for security posture management.\nSkills:\nFigma, Qualitative Research, 0\u21921, Quantitative Research, Accessibility, User Research, B2B SaaS, Usability Testing, Component Libraries, WCAG, Prototyping, Wireframing, B2C, Growth, Design Systems"
+  },
+  {
+    "id": "cand_004",
+    "name": "Rowan Kim",
+    "headline": "Design Lead",
+    "location": "Seattle, WA",
+    "years_experience": 6,
+    "industries": [
+      "Logistics",
+      "Healthcare"
+    ],
+    "companies": [
+      "AcmeCloud",
+      "WorkFlowPro",
+      "Learnly",
+      "SecureStack"
+    ],
+    "skills": [
+      "Growth",
+      "Data Visualization",
+      "Accessibility",
+      "Wireframing",
+      "Interaction Design",
+      "Motion Design",
+      "Web Design",
+      "WCAG",
+      "Design Systems"
+    ],
+    "resume_text": "Rowan Kim \u2014 Design Lead (6+ years)\nSummary:\nProduct-focused designer with experience in Logistics, Healthcare. Skilled in Growth, Data Visualization, Accessibility, Wireframing, Interaction Design, Motion Design.\nExperience:\n- AcmeCloud: Design Lead (3 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for logistics ops.\n- WorkFlowPro: Design Lead (1 yrs)\n  \u2022 Conducted usability testing with 8 users; translated insights into IA and interaction flows.\n  \u2022 Conducted customer interviews with 22 users; translated insights into IA and interaction flows.\n- Learnly: Design Lead (1 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 5 weeks.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for developer experience.\nSkills:\nGrowth, Data Visualization, Accessibility, Wireframing, Interaction Design, Motion Design, Web Design, WCAG, Design Systems"
+  },
+  {
+    "id": "cand_005",
+    "name": "Riley Clark",
+    "headline": "Principal Product Designer",
+    "location": "Chicago, IL",
+    "years_experience": 9,
+    "industries": [
+      "Enterprise SaaS",
+      "Logistics"
+    ],
+    "companies": [
+      "Learnly",
+      "MarketHub",
+      "SocialLoop",
+      "DevForge"
+    ],
+    "skills": [
+      "Figma",
+      "Design Ops",
+      "WCAG",
+      "User Research",
+      "Component Libraries",
+      "HTML/CSS",
+      "Design Systems",
+      "Quantitative Research",
+      "Mobile Design",
+      "Service Design",
+      "A/B Testing"
+    ],
+    "resume_text": "Riley Clark \u2014 Principal Product Designer (9+ years)\nSummary:\nProduct-focused designer with experience in Enterprise SaaS, Logistics. Skilled in Figma, Design Ops, WCAG, User Research, Component Libraries, HTML/CSS.\nExperience:\n- Learnly: Principal Product Designer (3 yrs)\n  \u2022 Built and scaled a design system across 4 teams; improved consistency and velocity.\n  \u2022 Designed audit logs for enterprise customers; reduced time-to-task by 21%.\n- MarketHub: Principal Product Designer (1 yrs)\n  \u2022 Designed audit logs for enterprise customers; reduced time-to-task by 39%.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n- SocialLoop: Principal Product Designer (1 yrs)\n  \u2022 Conducted heuristic evaluation with 22 users; translated insights into IA and interaction flows.\n  \u2022 Designed API documentation UX for enterprise customers; reduced time-to-task by 37%.\nSkills:\nFigma, Design Ops, WCAG, User Research, Component Libraries, HTML/CSS, Design Systems, Quantitative Research, Mobile Design, Service Design, A/B Testing"
+  },
+  {
+    "id": "cand_006",
+    "name": "Finley Wilson",
+    "headline": "Principal Product Designer",
+    "location": "Seattle, WA",
+    "years_experience": 7,
+    "industries": [
+      "Enterprise SaaS",
+      "Healthcare"
+    ],
+    "companies": [
+      "AcmeCloud",
+      "FinPay",
+      "DataVista",
+      "WorkFlowPro"
+    ],
+    "skills": [
+      "Figma",
+      "React",
+      "Product Strategy",
+      "A/B Testing",
+      "Design Ops",
+      "Component Libraries",
+      "Facilitation",
+      "B2B SaaS",
+      "Journey Mapping"
+    ],
+    "resume_text": "Finley Wilson \u2014 Principal Product Designer (7+ years)\nSummary:\nProduct-focused designer with experience in Enterprise SaaS, Healthcare. Skilled in Figma, React, Product Strategy, A/B Testing, Design Ops, Component Libraries.\nExperience:\n- AcmeCloud: Principal Product Designer (2 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 11 weeks.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for healthcare scheduling.\n- FinPay: Principal Product Designer (1 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Built and scaled a design system across 9 teams; improved consistency and velocity.\n- DataVista: Principal Product Designer (1 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\nSkills:\nFigma, React, Product Strategy, A/B Testing, Design Ops, Component Libraries, Facilitation, B2B SaaS, Journey Mapping"
+  },
+  {
+    "id": "cand_007",
+    "name": "Drew Nguyen",
+    "headline": "Design Lead",
+    "location": "Los Angeles, CA",
+    "years_experience": 10,
+    "industries": [
+      "Marketplace",
+      "Consumer Social"
+    ],
+    "companies": [
+      "FinPay",
+      "DataVista",
+      "MarketHub",
+      "CodeCanvas"
+    ],
+    "skills": [
+      "Figma",
+      "0\u21921",
+      "Journey Mapping",
+      "Prototyping",
+      "Design Systems",
+      "Service Design",
+      "Enterprise UX",
+      "User Research"
+    ],
+    "resume_text": "Drew Nguyen \u2014 Design Lead (10+ years)\nSummary:\nProduct-focused designer with experience in Marketplace, Consumer Social. Skilled in Figma, 0\u21921, Journey Mapping, Prototyping, Design Systems, Service Design.\nExperience:\n- FinPay: Design Lead (3 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- DataVista: Design Lead (1 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- MarketHub: Design Lead (3 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for fintech risk.\nSkills:\nFigma, 0\u21921, Journey Mapping, Prototyping, Design Systems, Service Design, Enterprise UX, User Research"
+  },
+  {
+    "id": "cand_008",
+    "name": "Reese Lewis",
+    "headline": "Design Lead",
+    "location": "Austin, TX",
+    "years_experience": 7,
+    "industries": [
+      "Fintech",
+      "E-commerce"
+    ],
+    "companies": [
+      "WorkFlowPro",
+      "AcmeCloud",
+      "CodeCanvas",
+      "DevForge"
+    ],
+    "skills": [
+      "Design Ops",
+      "Motion Design",
+      "WCAG",
+      "Usability Testing",
+      "Product Strategy",
+      "Quantitative Research",
+      "Design Systems",
+      "Metrics",
+      "Journey Mapping",
+      "Enterprise UX",
+      "React"
+    ],
+    "resume_text": "Reese Lewis \u2014 Design Lead (7+ years)\nSummary:\nProduct-focused designer with experience in Fintech, E-commerce. Skilled in Design Ops, Motion Design, WCAG, Usability Testing, Product Strategy, Quantitative Research.\nExperience:\n- WorkFlowPro: Design Lead (2 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Designed checkout experience for admin customers; reduced time-to-task by 11%.\n- AcmeCloud: Design Lead (3 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for healthcare scheduling.\n- CodeCanvas: Design Lead (2 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\nSkills:\nDesign Ops, Motion Design, WCAG, Usability Testing, Product Strategy, Quantitative Research, Design Systems, Metrics, Journey Mapping, Enterprise UX, React"
+  },
+  {
+    "id": "cand_009",
+    "name": "Avery Davis",
+    "headline": "Senior UX Designer",
+    "location": "Remote, Canada",
+    "years_experience": 15,
+    "industries": [
+      "Enterprise SaaS",
+      "Cybersecurity"
+    ],
+    "companies": [
+      "DevForge",
+      "SocialLoop",
+      "Learnly",
+      "HealthBridge"
+    ],
+    "skills": [
+      "Figma",
+      "Product Strategy",
+      "React",
+      "Data Visualization",
+      "Component Libraries",
+      "Growth",
+      "Information Architecture",
+      "Quantitative Research",
+      "Prototyping",
+      "Design Systems"
+    ],
+    "resume_text": "Avery Davis \u2014 Senior UX Designer (15+ years)\nSummary:\nProduct-focused designer with experience in Enterprise SaaS, Cybersecurity. Skilled in Figma, Product Strategy, React, Data Visualization, Component Libraries, Growth.\nExperience:\n- DevForge: Senior UX Designer (3 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for logistics ops.\n- SocialLoop: Senior UX Designer (2 yrs)\n  \u2022 Conducted usability testing with 20 users; translated insights into IA and interaction flows.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for fintech risk.\n- Learnly: Senior UX Designer (2 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Designed portfolio builder for consumer customers; reduced time-to-task by 13%.\nSkills:\nFigma, Product Strategy, React, Data Visualization, Component Libraries, Growth, Information Architecture, Quantitative Research, Prototyping, Design Systems"
+  },
+  {
+    "id": "cand_010",
+    "name": "Jamie Robinson",
+    "headline": "UX Engineer",
+    "location": "Boston, MA",
+    "years_experience": 13,
+    "industries": [
+      "Logistics",
+      "Edtech"
+    ],
+    "companies": [
+      "DataVista",
+      "ShipRight",
+      "ShopCart",
+      "AcmeCloud"
+    ],
+    "skills": [
+      "Growth",
+      "Service Design",
+      "Workshop Leadership",
+      "Data Visualization",
+      "HTML/CSS",
+      "Interaction Design",
+      "0\u21921",
+      "Figma"
+    ],
+    "resume_text": "Jamie Robinson \u2014 UX Engineer (13+ years)\nSummary:\nProduct-focused designer with experience in Logistics, Edtech. Skilled in Growth, Service Design, Workshop Leadership, Data Visualization, HTML/CSS, Interaction Design.\nExperience:\n- DataVista: UX Engineer (2 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Built and scaled a design system across 6 teams; improved consistency and velocity.\n- ShipRight: UX Engineer (1 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n- ShopCart: UX Engineer (1 yrs)\n  \u2022 Led end-to-end design for Billing Platform impacting NPS +12.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 9 weeks.\nSkills:\nGrowth, Service Design, Workshop Leadership, Data Visualization, HTML/CSS, Interaction Design, 0\u21921, Figma"
+  },
+  {
+    "id": "cand_011",
+    "name": "Reese Lee",
+    "headline": "Product Design Manager",
+    "location": "Seattle, WA",
+    "years_experience": 9,
+    "industries": [
+      "Consumer Social",
+      "Enterprise SaaS"
+    ],
+    "companies": [
+      "DevForge",
+      "WorkFlowPro",
+      "RetailPulse",
+      "ClinicOS"
+    ],
+    "skills": [
+      "Enterprise UX",
+      "User Research",
+      "React",
+      "Figma",
+      "Service Design",
+      "Journey Mapping",
+      "Wireframing",
+      "Qualitative Research",
+      "Prototyping",
+      "Information Architecture",
+      "Metrics",
+      "Stakeholder Management",
+      "WCAG",
+      "HTML/CSS",
+      "Design Systems"
+    ],
+    "resume_text": "Reese Lee \u2014 Product Design Manager (9+ years)\nSummary:\nProduct-focused designer with experience in Consumer Social, Enterprise SaaS. Skilled in Enterprise UX, User Research, React, Figma, Service Design, Journey Mapping.\nExperience:\n- DevForge: Product Design Manager (2 yrs)\n  \u2022 Designed API documentation UX for admin customers; reduced time-to-task by 34%.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 11 weeks.\n- WorkFlowPro: Product Design Manager (2 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n- RetailPulse: Product Design Manager (2 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Mentored designers and established critique rituals and design operations.\nSkills:\nEnterprise UX, User Research, React, Figma, Service Design, Journey Mapping, Wireframing, Qualitative Research, Prototyping, Information Architecture, Metrics, Stakeholder Management, WCAG, HTML/CSS, Design Systems"
+  },
+  {
+    "id": "cand_012",
+    "name": "Sam Allen",
+    "headline": "UX Designer",
+    "location": "New York, NY",
+    "years_experience": 8,
+    "industries": [
+      "Cybersecurity",
+      "E-commerce"
+    ],
+    "companies": [
+      "RetailPulse",
+      "SecureStack",
+      "Learnly",
+      "AcmeCloud"
+    ],
+    "skills": [
+      "Growth",
+      "0\u21921",
+      "Wireframing",
+      "Quantitative Research",
+      "Interaction Design",
+      "Facilitation",
+      "Enterprise UX",
+      "Usability Testing",
+      "Metrics",
+      "Service Design",
+      "Figma",
+      "Design Systems"
+    ],
+    "resume_text": "Sam Allen \u2014 UX Designer (8+ years)\nSummary:\nProduct-focused designer with experience in Cybersecurity, E-commerce. Skilled in Growth, 0\u21921, Wireframing, Quantitative Research, Interaction Design, Facilitation.\nExperience:\n- RetailPulse: UX Designer (2 yrs)\n  \u2022 Conducted contextual inquiry with 22 users; translated insights into IA and interaction flows.\n  \u2022 Built and scaled a design system across 8 teams; improved consistency and velocity.\n- SecureStack: UX Designer (1 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 10 weeks.\n- Learnly: UX Designer (2 yrs)\n  \u2022 Designed checkout experience for SMB customers; reduced time-to-task by 35%.\n  \u2022 Conducted usability testing with 18 users; translated insights into IA and interaction flows.\nSkills:\nGrowth, 0\u21921, Wireframing, Quantitative Research, Interaction Design, Facilitation, Enterprise UX, Usability Testing, Metrics, Service Design, Figma, Design Systems"
+  },
+  {
+    "id": "cand_013",
+    "name": "Alex Patel",
+    "headline": "Principal Product Designer",
+    "location": "Boston, MA",
+    "years_experience": 5,
+    "industries": [
+      "Fintech",
+      "Logistics"
+    ],
+    "companies": [
+      "SecureStack",
+      "ClinicOS",
+      "RetailPulse",
+      "ShopCart"
+    ],
+    "skills": [
+      "Figma",
+      "WCAG",
+      "B2B SaaS",
+      "HTML/CSS",
+      "Accessibility",
+      "B2C",
+      "Growth",
+      "Metrics"
+    ],
+    "resume_text": "Alex Patel \u2014 Principal Product Designer (5+ years)\nSummary:\nProduct-focused designer with experience in Fintech, Logistics. Skilled in Figma, WCAG, B2B SaaS, HTML/CSS, Accessibility, B2C.\nExperience:\n- SecureStack: Principal Product Designer (2 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for logistics ops.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- ClinicOS: Principal Product Designer (1 yrs)\n  \u2022 Conducted contextual inquiry with 9 users; translated insights into IA and interaction flows.\n  \u2022 Designed API documentation UX for power-user customers; reduced time-to-task by 38%.\n- RetailPulse: Principal Product Designer (1 yrs)\n  \u2022 Led end-to-end design for Reporting Suite impacting support tickets -30%.\n  \u2022 Built and scaled a component library across 8 teams; improved consistency and velocity.\nSkills:\nFigma, WCAG, B2B SaaS, HTML/CSS, Accessibility, B2C, Growth, Metrics"
+  },
+  {
+    "id": "cand_014",
+    "name": "Cameron Walker",
+    "headline": "Product Designer",
+    "location": "Los Angeles, CA",
+    "years_experience": 3,
+    "industries": [
+      "Healthcare",
+      "E-commerce"
+    ],
+    "companies": [
+      "FinPay",
+      "RetailPulse",
+      "Learnly",
+      "SocialLoop"
+    ],
+    "skills": [
+      "Prototyping",
+      "Figma",
+      "Metrics",
+      "User Research",
+      "Stakeholder Management",
+      "Component Libraries",
+      "Design Ops",
+      "Usability Testing",
+      "Information Architecture",
+      "B2B SaaS",
+      "0\u21921",
+      "Design Systems"
+    ],
+    "resume_text": "Cameron Walker \u2014 Product Designer (3+ years)\nSummary:\nProduct-focused designer with experience in Healthcare, E-commerce. Skilled in Prototyping, Figma, Metrics, User Research, Stakeholder Management, Component Libraries.\nExperience:\n- FinPay: Product Designer (2 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for fintech risk.\n  \u2022 Conducted heuristic evaluation with 11 users; translated insights into IA and interaction flows.\n- RetailPulse: Product Designer (2 yrs)\n  \u2022 Built and scaled a UI kit across 8 teams; improved consistency and velocity.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n- Learnly: Product Designer (2 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 4 weeks.\nSkills:\nPrototyping, Figma, Metrics, User Research, Stakeholder Management, Component Libraries, Design Ops, Usability Testing, Information Architecture, B2B SaaS, 0\u21921, Design Systems"
+  },
+  {
+    "id": "cand_015",
+    "name": "Hayden Davis",
+    "headline": "Senior UX Designer",
+    "location": "Los Angeles, CA",
+    "years_experience": 4,
+    "industries": [
+      "Enterprise SaaS",
+      "E-commerce"
+    ],
+    "companies": [
+      "WorkFlowPro",
+      "HealthBridge",
+      "SecureStack",
+      "FinPay"
+    ],
+    "skills": [
+      "Figma",
+      "Product Strategy",
+      "Web Design",
+      "Accessibility",
+      "Quantitative Research",
+      "B2B SaaS",
+      "Information Architecture",
+      "HTML/CSS",
+      "Stakeholder Management",
+      "0\u21921",
+      "Design Systems"
+    ],
+    "resume_text": "Hayden Davis \u2014 Senior UX Designer (4+ years)\nSummary:\nProduct-focused designer with experience in Enterprise SaaS, E-commerce. Skilled in Figma, Product Strategy, Web Design, Accessibility, Quantitative Research, B2B SaaS.\nExperience:\n- WorkFlowPro: Senior UX Designer (1 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for B2B SaaS.\n  \u2022 Conducted usability testing with 18 users; translated insights into IA and interaction flows.\n- HealthBridge: Senior UX Designer (1 yrs)\n  \u2022 Led end-to-end design for Integrations Hub impacting $20M ARR pipeline.\n  \u2022 Designed role-based access controls for admin customers; reduced time-to-task by 37%.\n- SecureStack: Senior UX Designer (1 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\nSkills:\nFigma, Product Strategy, Web Design, Accessibility, Quantitative Research, B2B SaaS, Information Architecture, HTML/CSS, Stakeholder Management, 0\u21921, Design Systems"
+  },
+  {
+    "id": "cand_016",
+    "name": "Jamie Martinez",
+    "headline": "Senior Interaction Designer",
+    "location": "Seattle, WA",
+    "years_experience": 8,
+    "industries": [
+      "Enterprise SaaS",
+      "Consumer Social"
+    ],
+    "companies": [
+      "ShipRight",
+      "WorkFlowPro",
+      "ShopCart",
+      "SocialLoop"
+    ],
+    "skills": [
+      "Figma",
+      "0\u21921",
+      "React",
+      "Qualitative Research",
+      "Metrics",
+      "Facilitation",
+      "Design Ops",
+      "Wireframing",
+      "Mobile Design",
+      "Journey Mapping",
+      "Component Libraries"
+    ],
+    "resume_text": "Jamie Martinez \u2014 Senior Interaction Designer (8+ years)\nSummary:\nProduct-focused designer with experience in Enterprise SaaS, Consumer Social. Skilled in Figma, 0\u21921, React, Qualitative Research, Metrics, Facilitation.\nExperience:\n- ShipRight: Senior Interaction Designer (2 yrs)\n  \u2022 Conducted customer interviews with 10 users; translated insights into IA and interaction flows.\n  \u2022 Mentored designers and established critique rituals and design operations.\n- WorkFlowPro: Senior Interaction Designer (3 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Led end-to-end design for Admin Console impacting 50k MAUs.\n- ShopCart: Senior Interaction Designer (2 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 11 weeks.\n  \u2022 Designed API documentation UX for enterprise customers; reduced time-to-task by 44%.\nSkills:\nFigma, 0\u21921, React, Qualitative Research, Metrics, Facilitation, Design Ops, Wireframing, Mobile Design, Journey Mapping, Component Libraries"
+  },
+  {
+    "id": "cand_017",
+    "name": "Taylor Allen",
+    "headline": "Product Manager",
+    "location": "Austin, TX",
+    "years_experience": 7,
+    "industries": [
+      "Healthcare",
+      "Cybersecurity"
+    ],
+    "companies": [
+      "SocialLoop",
+      "Learnly",
+      "MarketHub",
+      "DevForge"
+    ],
+    "skills": [
+      "Design Systems",
+      "React",
+      "Accessibility",
+      "Motion Design",
+      "Qualitative Research",
+      "Figma",
+      "Wireframing",
+      "HTML/CSS",
+      "0\u21921",
+      "Usability Testing",
+      "A/B Testing"
+    ],
+    "resume_text": "Taylor Allen \u2014 Product Manager (7+ years)\nSummary:\nProduct-focused designer with experience in Healthcare, Cybersecurity. Skilled in Design Systems, React, Accessibility, Motion Design, Qualitative Research, Figma.\nExperience:\n- SocialLoop: Product Manager (3 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for developer experience.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n- Learnly: Product Manager (2 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 9 weeks.\n  \u2022 Mentored designers and established critique rituals and design operations.\n- MarketHub: Product Manager (3 yrs)\n  \u2022 Conducted customer interviews with 14 users; translated insights into IA and interaction flows.\n  \u2022 Conducted customer interviews with 16 users; translated insights into IA and interaction flows.\nSkills:\nDesign Systems, React, Accessibility, Motion Design, Qualitative Research, Figma, Wireframing, HTML/CSS, 0\u21921, Usability Testing, A/B Testing"
+  },
+  {
+    "id": "cand_018",
+    "name": "Morgan Brown",
+    "headline": "Design Lead",
+    "location": "Austin, TX",
+    "years_experience": 5,
+    "industries": [
+      "Logistics",
+      "Consumer Social"
+    ],
+    "companies": [
+      "WorkFlowPro",
+      "ShopCart",
+      "MarketHub",
+      "DataVista"
+    ],
+    "skills": [
+      "Stakeholder Management",
+      "Wireframing",
+      "Data Visualization",
+      "Prototyping",
+      "Information Architecture",
+      "Usability Testing",
+      "Facilitation",
+      "Metrics",
+      "Qualitative Research",
+      "A/B Testing",
+      "React",
+      "Service Design",
+      "Figma",
+      "Design Systems"
+    ],
+    "resume_text": "Morgan Brown \u2014 Design Lead (5+ years)\nSummary:\nProduct-focused designer with experience in Logistics, Consumer Social. Skilled in Stakeholder Management, Wireframing, Data Visualization, Prototyping, Information Architecture, Usability Testing.\nExperience:\n- WorkFlowPro: Design Lead (2 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Built and scaled a component library across 7 teams; improved consistency and velocity.\n- ShopCart: Design Lead (2 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Led end-to-end design for Mobile App impacting conversion +8%.\n- MarketHub: Design Lead (1 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\nSkills:\nStakeholder Management, Wireframing, Data Visualization, Prototyping, Information Architecture, Usability Testing, Facilitation, Metrics, Qualitative Research, A/B Testing, React, Service Design, Figma, Design Systems"
+  },
+  {
+    "id": "cand_019",
+    "name": "Skyler Clark",
+    "headline": "Product Design Manager",
+    "location": "Chicago, IL",
+    "years_experience": 14,
+    "industries": [
+      "Fintech",
+      "E-commerce"
+    ],
+    "companies": [
+      "SecureStack",
+      "DataVista",
+      "MarketHub",
+      "WorkFlowPro"
+    ],
+    "skills": [
+      "Growth",
+      "Information Architecture",
+      "Interaction Design",
+      "Accessibility",
+      "Component Libraries",
+      "React",
+      "Wireframing",
+      "Quantitative Research",
+      "Metrics",
+      "Service Design",
+      "Journey Mapping",
+      "B2C",
+      "Design Systems"
+    ],
+    "resume_text": "Skyler Clark \u2014 Product Design Manager (14+ years)\nSummary:\nProduct-focused designer with experience in Fintech, E-commerce. Skilled in Growth, Information Architecture, Interaction Design, Accessibility, Component Libraries, React.\nExperience:\n- SecureStack: Product Design Manager (1 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for marketplace trust & safety.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 9 weeks.\n- DataVista: Product Design Manager (2 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Mentored designers and established critique rituals and design operations.\n- MarketHub: Product Design Manager (2 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for fintech risk.\nSkills:\nGrowth, Information Architecture, Interaction Design, Accessibility, Component Libraries, React, Wireframing, Quantitative Research, Metrics, Service Design, Journey Mapping, B2C, Design Systems"
+  },
+  {
+    "id": "cand_020",
+    "name": "Morgan Wang",
+    "headline": "Design Lead",
+    "location": "Austin, TX",
+    "years_experience": 6,
+    "industries": [
+      "Enterprise SaaS",
+      "Healthcare"
+    ],
+    "companies": [
+      "RetailPulse",
+      "Learnly",
+      "SecureStack",
+      "WorkFlowPro"
+    ],
+    "skills": [
+      "Journey Mapping",
+      "Usability Testing",
+      "0\u21921",
+      "Service Design",
+      "A/B Testing",
+      "B2B SaaS",
+      "Design Ops",
+      "Quantitative Research",
+      "Interaction Design",
+      "Enterprise UX",
+      "B2C"
+    ],
+    "resume_text": "Morgan Wang \u2014 Design Lead (6+ years)\nSummary:\nProduct-focused designer with experience in Enterprise SaaS, Healthcare. Skilled in Journey Mapping, Usability Testing, 0\u21921, Service Design, A/B Testing, B2B SaaS.\nExperience:\n- RetailPulse: Design Lead (3 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n- Learnly: Design Lead (1 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Designed checkout experience for SMB customers; reduced time-to-task by 41%.\n- SecureStack: Design Lead (2 yrs)\n  \u2022 Conducted usability testing with 18 users; translated insights into IA and interaction flows.\n  \u2022 Designed role-based access controls for power-user customers; reduced time-to-task by 44%.\nSkills:\nJourney Mapping, Usability Testing, 0\u21921, Service Design, A/B Testing, B2B SaaS, Design Ops, Quantitative Research, Interaction Design, Enterprise UX, B2C"
+  },
+  {
+    "id": "cand_021",
+    "name": "Emerson Kim",
+    "headline": "Product Design Manager",
+    "location": "Remote, Canada",
+    "years_experience": 13,
+    "industries": [
+      "Fintech",
+      "Enterprise SaaS"
+    ],
+    "companies": [
+      "Learnly",
+      "RetailPulse",
+      "HealthBridge",
+      "DevForge"
+    ],
+    "skills": [
+      "B2C",
+      "Data Visualization",
+      "Figma",
+      "Workshop Leadership",
+      "Facilitation",
+      "Service Design",
+      "A/B Testing",
+      "Motion Design",
+      "Wireframing",
+      "Usability Testing",
+      "Qualitative Research",
+      "Enterprise UX",
+      "Quantitative Research",
+      "Design Systems"
+    ],
+    "resume_text": "Emerson Kim \u2014 Product Design Manager (13+ years)\nSummary:\nProduct-focused designer with experience in Fintech, Enterprise SaaS. Skilled in B2C, Data Visualization, Figma, Workshop Leadership, Facilitation, Service Design.\nExperience:\n- Learnly: Product Design Manager (3 yrs)\n  \u2022 Designed role-based access controls for admin customers; reduced time-to-task by 43%.\n  \u2022 Built and scaled a UI kit across 9 teams; improved consistency and velocity.\n- RetailPulse: Product Design Manager (2 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Built and scaled a design system across 10 teams; improved consistency and velocity.\n- HealthBridge: Product Design Manager (2 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for developer experience.\n  \u2022 Mentored designers and established critique rituals and design operations.\nSkills:\nB2C, Data Visualization, Figma, Workshop Leadership, Facilitation, Service Design, A/B Testing, Motion Design, Wireframing, Usability Testing, Qualitative Research, Enterprise UX, Quantitative Research, Design Systems"
+  },
+  {
+    "id": "cand_022",
+    "name": "Drew Allen",
+    "headline": "Senior Interaction Designer",
+    "location": "Denver, CO",
+    "years_experience": 10,
+    "industries": [
+      "Consumer Social",
+      "Edtech"
+    ],
+    "companies": [
+      "DevForge",
+      "CodeCanvas",
+      "AcmeCloud",
+      "SocialLoop"
+    ],
+    "skills": [
+      "Figma",
+      "Accessibility",
+      "Quantitative Research",
+      "Enterprise UX",
+      "Usability Testing",
+      "HTML/CSS",
+      "Facilitation",
+      "B2C",
+      "Product Strategy",
+      "Data Visualization",
+      "0\u21921",
+      "React",
+      "Service Design"
+    ],
+    "resume_text": "Drew Allen \u2014 Senior Interaction Designer (10+ years)\nSummary:\nProduct-focused designer with experience in Consumer Social, Edtech. Skilled in Figma, Accessibility, Quantitative Research, Enterprise UX, Usability Testing, HTML/CSS.\nExperience:\n- DevForge: Senior Interaction Designer (3 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 8 weeks.\n- CodeCanvas: Senior Interaction Designer (2 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for healthcare scheduling.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n- AcmeCloud: Senior Interaction Designer (3 yrs)\n  \u2022 Led end-to-end design for Workflow Automation impacting support tickets -30%.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\nSkills:\nFigma, Accessibility, Quantitative Research, Enterprise UX, Usability Testing, HTML/CSS, Facilitation, B2C, Product Strategy, Data Visualization, 0\u21921, React, Service Design"
+  },
+  {
+    "id": "cand_023",
+    "name": "Hayden Allen",
+    "headline": "UX/UI Designer",
+    "location": "Los Angeles, CA",
+    "years_experience": 9,
+    "industries": [
+      "Developer Tools",
+      "Marketplace"
+    ],
+    "companies": [
+      "SocialLoop",
+      "AcmeCloud",
+      "FinPay",
+      "RetailPulse"
+    ],
+    "skills": [
+      "Accessibility",
+      "0\u21921",
+      "Figma",
+      "Qualitative Research",
+      "Journey Mapping",
+      "HTML/CSS",
+      "Usability Testing",
+      "Metrics",
+      "Facilitation",
+      "Service Design",
+      "User Research",
+      "B2B SaaS",
+      "WCAG",
+      "Stakeholder Management",
+      "Design Systems"
+    ],
+    "resume_text": "Hayden Allen \u2014 UX/UI Designer (9+ years)\nSummary:\nProduct-focused designer with experience in Developer Tools, Marketplace. Skilled in Accessibility, 0\u21921, Figma, Qualitative Research, Journey Mapping, HTML/CSS.\nExperience:\n- SocialLoop: UX/UI Designer (1 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Led end-to-end design for Design System impacting $20M ARR pipeline.\n- AcmeCloud: UX/UI Designer (2 yrs)\n  \u2022 Built and scaled a UI kit across 4 teams; improved consistency and velocity.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for security posture management.\n- FinPay: UX/UI Designer (3 yrs)\n  \u2022 Led end-to-end design for Admin Console impacting NPS +12.\n  \u2022 Mentored designers and established critique rituals and design operations.\nSkills:\nAccessibility, 0\u21921, Figma, Qualitative Research, Journey Mapping, HTML/CSS, Usability Testing, Metrics, Facilitation, Service Design, User Research, B2B SaaS, WCAG, Stakeholder Management, Design Systems"
+  },
+  {
+    "id": "cand_024",
+    "name": "Riley Lewis",
+    "headline": "UX Designer",
+    "location": "Austin, TX",
+    "years_experience": 15,
+    "industries": [
+      "Cybersecurity",
+      "Fintech"
+    ],
+    "companies": [
+      "CodeCanvas",
+      "ShipRight",
+      "AcmeCloud",
+      "DataVista"
+    ],
+    "skills": [
+      "Design Systems",
+      "Qualitative Research",
+      "Design Ops",
+      "Journey Mapping",
+      "Information Architecture",
+      "Enterprise UX",
+      "Figma",
+      "B2C",
+      "Interaction Design",
+      "User Research",
+      "Stakeholder Management",
+      "HTML/CSS",
+      "B2B SaaS"
+    ],
+    "resume_text": "Riley Lewis \u2014 UX Designer (15+ years)\nSummary:\nProduct-focused designer with experience in Cybersecurity, Fintech. Skilled in Design Systems, Qualitative Research, Design Ops, Journey Mapping, Information Architecture, Enterprise UX.\nExperience:\n- CodeCanvas: UX Designer (1 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- ShipRight: UX Designer (3 yrs)\n  \u2022 Designed API documentation UX for enterprise customers; reduced time-to-task by 19%.\n  \u2022 Led end-to-end design for Analytics Dashboard impacting conversion +8%.\n- AcmeCloud: UX Designer (1 yrs)\n  \u2022 Built and scaled a component library across 5 teams; improved consistency and velocity.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\nSkills:\nDesign Systems, Qualitative Research, Design Ops, Journey Mapping, Information Architecture, Enterprise UX, Figma, B2C, Interaction Design, User Research, Stakeholder Management, HTML/CSS, B2B SaaS"
+  },
+  {
+    "id": "cand_025",
+    "name": "Hayden Martinez",
+    "headline": "Lead Product Designer",
+    "location": "Los Angeles, CA",
+    "years_experience": 5,
+    "industries": [
+      "E-commerce",
+      "Developer Tools"
+    ],
+    "companies": [
+      "ShopCart",
+      "AcmeCloud",
+      "FinPay",
+      "WorkFlowPro"
+    ],
+    "skills": [
+      "Figma",
+      "HTML/CSS",
+      "Information Architecture",
+      "Stakeholder Management",
+      "User Research",
+      "Product Strategy",
+      "A/B Testing",
+      "Qualitative Research",
+      "Component Libraries",
+      "0\u21921",
+      "Prototyping",
+      "B2C",
+      "Quantitative Research",
+      "B2B SaaS"
+    ],
+    "resume_text": "Hayden Martinez \u2014 Lead Product Designer (5+ years)\nSummary:\nProduct-focused designer with experience in E-commerce, Developer Tools. Skilled in Figma, HTML/CSS, Information Architecture, Stakeholder Management, User Research, Product Strategy.\nExperience:\n- ShopCart: Lead Product Designer (3 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for B2B SaaS.\n- AcmeCloud: Lead Product Designer (3 yrs)\n  \u2022 Built and scaled a UI kit across 6 teams; improved consistency and velocity.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- FinPay: Lead Product Designer (1 yrs)\n  \u2022 Designed role-based access controls for power-user customers; reduced time-to-task by 39%.\n  \u2022 Conducted customer interviews with 7 users; translated insights into IA and interaction flows.\nSkills:\nFigma, HTML/CSS, Information Architecture, Stakeholder Management, User Research, Product Strategy, A/B Testing, Qualitative Research, Component Libraries, 0\u21921, Prototyping, B2C, Quantitative Research, B2B SaaS"
+  },
+  {
+    "id": "cand_026",
+    "name": "Hayden Walker",
+    "headline": "Visual Designer",
+    "location": "New York, NY",
+    "years_experience": 7,
+    "industries": [
+      "Consumer Social",
+      "Cybersecurity"
+    ],
+    "companies": [
+      "WorkFlowPro",
+      "ShipRight",
+      "HealthBridge",
+      "AcmeCloud"
+    ],
+    "skills": [
+      "Figma",
+      "Enterprise UX",
+      "A/B Testing",
+      "B2B SaaS",
+      "Mobile Design",
+      "Web Design",
+      "Wireframing",
+      "Product Strategy",
+      "Design Systems"
+    ],
+    "resume_text": "Hayden Walker \u2014 Visual Designer (7+ years)\nSummary:\nProduct-focused designer with experience in Consumer Social, Cybersecurity. Skilled in Figma, Enterprise UX, A/B Testing, B2B SaaS, Mobile Design, Web Design.\nExperience:\n- WorkFlowPro: Visual Designer (3 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 9 weeks.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 4 weeks.\n- ShipRight: Visual Designer (2 yrs)\n  \u2022 Built and scaled a design system across 8 teams; improved consistency and velocity.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 5 weeks.\n- HealthBridge: Visual Designer (2 yrs)\n  \u2022 Built and scaled a component library across 6 teams; improved consistency and velocity.\n  \u2022 Led end-to-end design for Integrations Hub impacting NPS +12.\nSkills:\nFigma, Enterprise UX, A/B Testing, B2B SaaS, Mobile Design, Web Design, Wireframing, Product Strategy, Design Systems"
+  },
+  {
+    "id": "cand_027",
+    "name": "Sam Clark",
+    "headline": "UX Researcher",
+    "location": "Remote, US",
+    "years_experience": 7,
+    "industries": [
+      "Marketplace",
+      "Edtech"
+    ],
+    "companies": [
+      "SecureStack",
+      "MarketHub",
+      "DevForge",
+      "SocialLoop"
+    ],
+    "skills": [
+      "B2C",
+      "Web Design",
+      "Product Strategy",
+      "Service Design",
+      "Stakeholder Management",
+      "Design Ops",
+      "Journey Mapping",
+      "Interaction Design",
+      "Facilitation",
+      "Design Systems"
+    ],
+    "resume_text": "Sam Clark \u2014 UX Researcher (7+ years)\nSummary:\nProduct-focused designer with experience in Marketplace, Edtech. Skilled in B2C, Web Design, Product Strategy, Service Design, Stakeholder Management, Design Ops.\nExperience:\n- SecureStack: UX Researcher (2 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n- MarketHub: UX Researcher (1 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n- DevForge: UX Researcher (1 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 9 weeks.\nSkills:\nB2C, Web Design, Product Strategy, Service Design, Stakeholder Management, Design Ops, Journey Mapping, Interaction Design, Facilitation, Design Systems"
+  },
+  {
+    "id": "cand_028",
+    "name": "Parker Walker",
+    "headline": "Principal Product Designer",
+    "location": "Boston, MA",
+    "years_experience": 12,
+    "industries": [
+      "Logistics",
+      "Consumer Social"
+    ],
+    "companies": [
+      "SocialLoop",
+      "ShopCart",
+      "FinPay",
+      "Learnly"
+    ],
+    "skills": [
+      "Figma",
+      "Design Systems",
+      "Enterprise UX",
+      "Component Libraries",
+      "Metrics",
+      "0\u21921",
+      "React",
+      "Service Design",
+      "Accessibility",
+      "B2C",
+      "Mobile Design",
+      "Motion Design",
+      "B2B SaaS"
+    ],
+    "resume_text": "Parker Walker \u2014 Principal Product Designer (12+ years)\nSummary:\nProduct-focused designer with experience in Logistics, Consumer Social. Skilled in Figma, Design Systems, Enterprise UX, Component Libraries, Metrics, 0\u21921.\nExperience:\n- SocialLoop: Principal Product Designer (2 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n- ShopCart: Principal Product Designer (3 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n- FinPay: Principal Product Designer (2 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\nSkills:\nFigma, Design Systems, Enterprise UX, Component Libraries, Metrics, 0\u21921, React, Service Design, Accessibility, B2C, Mobile Design, Motion Design, B2B SaaS"
+  },
+  {
+    "id": "cand_029",
+    "name": "Alex Lee",
+    "headline": "Senior UX Designer",
+    "location": "Los Angeles, CA",
+    "years_experience": 14,
+    "industries": [
+      "E-commerce",
+      "Healthcare"
+    ],
+    "companies": [
+      "SecureStack",
+      "ClinicOS",
+      "MarketHub",
+      "SocialLoop"
+    ],
+    "skills": [
+      "Figma",
+      "Enterprise UX",
+      "Product Strategy",
+      "Usability Testing",
+      "Web Design",
+      "Design Systems",
+      "Workshop Leadership",
+      "Metrics"
+    ],
+    "resume_text": "Alex Lee \u2014 Senior UX Designer (14+ years)\nSummary:\nProduct-focused designer with experience in E-commerce, Healthcare. Skilled in Figma, Enterprise UX, Product Strategy, Usability Testing, Web Design, Design Systems.\nExperience:\n- SecureStack: Senior UX Designer (2 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Built and scaled a design system across 5 teams; improved consistency and velocity.\n- ClinicOS: Senior UX Designer (1 yrs)\n  \u2022 Conducted usability testing with 24 users; translated insights into IA and interaction flows.\n  \u2022 Mentored designers and established critique rituals and design operations.\n- MarketHub: Senior UX Designer (1 yrs)\n  \u2022 Led end-to-end design for Onboarding impacting conversion +8%.\n  \u2022 Built and scaled a UI kit across 6 teams; improved consistency and velocity.\nSkills:\nFigma, Enterprise UX, Product Strategy, Usability Testing, Web Design, Design Systems, Workshop Leadership, Metrics"
+  },
+  {
+    "id": "cand_030",
+    "name": "Riley Martinez",
+    "headline": "UX/UI Designer",
+    "location": "Austin, TX",
+    "years_experience": 9,
+    "industries": [
+      "Fintech",
+      "Consumer Social"
+    ],
+    "companies": [
+      "ShipRight",
+      "RetailPulse",
+      "Learnly",
+      "MarketHub"
+    ],
+    "skills": [
+      "Figma",
+      "Enterprise UX",
+      "Mobile Design",
+      "HTML/CSS",
+      "Usability Testing",
+      "WCAG",
+      "Quantitative Research",
+      "React",
+      "Design Systems"
+    ],
+    "resume_text": "Riley Martinez \u2014 UX/UI Designer (9+ years)\nSummary:\nProduct-focused designer with experience in Fintech, Consumer Social. Skilled in Figma, Enterprise UX, Mobile Design, HTML/CSS, Usability Testing, WCAG.\nExperience:\n- ShipRight: UX/UI Designer (1 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 6 weeks.\n  \u2022 Conducted customer interviews with 23 users; translated insights into IA and interaction flows.\n- RetailPulse: UX/UI Designer (2 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Designed notifications for SMB customers; reduced time-to-task by 17%.\n- Learnly: UX/UI Designer (1 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Conducted diary study with 15 users; translated insights into IA and interaction flows.\nSkills:\nFigma, Enterprise UX, Mobile Design, HTML/CSS, Usability Testing, WCAG, Quantitative Research, React, Design Systems"
+  },
+  {
+    "id": "cand_031",
+    "name": "Avery Chen",
+    "headline": "Lead Product Designer",
+    "location": "Boston, MA",
+    "years_experience": 14,
+    "industries": [
+      "Edtech",
+      "Consumer Social"
+    ],
+    "companies": [
+      "CodeCanvas",
+      "ShipRight",
+      "AcmeCloud",
+      "DataVista"
+    ],
+    "skills": [
+      "Figma",
+      "Enterprise UX",
+      "Metrics",
+      "Qualitative Research",
+      "Service Design",
+      "Motion Design",
+      "Facilitation",
+      "Product Strategy",
+      "B2B SaaS",
+      "Prototyping",
+      "Design Systems"
+    ],
+    "resume_text": "Avery Chen \u2014 Lead Product Designer (14+ years)\nSummary:\nProduct-focused designer with experience in Edtech, Consumer Social. Skilled in Figma, Enterprise UX, Metrics, Qualitative Research, Service Design, Motion Design.\nExperience:\n- CodeCanvas: Lead Product Designer (3 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 8 weeks.\n- ShipRight: Lead Product Designer (3 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for developer experience.\n  \u2022 Mentored designers and established critique rituals and design operations.\n- AcmeCloud: Lead Product Designer (3 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Led end-to-end design for Analytics Dashboard impacting support tickets -30%.\nSkills:\nFigma, Enterprise UX, Metrics, Qualitative Research, Service Design, Motion Design, Facilitation, Product Strategy, B2B SaaS, Prototyping, Design Systems"
+  },
+  {
+    "id": "cand_032",
+    "name": "Avery Young",
+    "headline": "Senior UX Designer",
+    "location": "San Francisco, CA",
+    "years_experience": 6,
+    "industries": [
+      "Cybersecurity",
+      "Consumer Social"
+    ],
+    "companies": [
+      "ShopCart",
+      "WorkFlowPro",
+      "CodeCanvas",
+      "AcmeCloud"
+    ],
+    "skills": [
+      "Figma",
+      "Wireframing",
+      "Data Visualization",
+      "User Research",
+      "Information Architecture",
+      "Facilitation",
+      "Accessibility",
+      "B2B SaaS",
+      "Enterprise UX"
+    ],
+    "resume_text": "Avery Young \u2014 Senior UX Designer (6+ years)\nSummary:\nProduct-focused designer with experience in Cybersecurity, Consumer Social. Skilled in Figma, Wireframing, Data Visualization, User Research, Information Architecture, Facilitation.\nExperience:\n- ShopCart: Senior UX Designer (3 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 9 weeks.\n- WorkFlowPro: Senior UX Designer (2 yrs)\n  \u2022 Conducted usability testing with 15 users; translated insights into IA and interaction flows.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- CodeCanvas: Senior UX Designer (1 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Designed portfolio builder for SMB customers; reduced time-to-task by 28%.\nSkills:\nFigma, Wireframing, Data Visualization, User Research, Information Architecture, Facilitation, Accessibility, B2B SaaS, Enterprise UX"
+  },
+  {
+    "id": "cand_033",
+    "name": "Riley Walker",
+    "headline": "Product Manager",
+    "location": "Austin, TX",
+    "years_experience": 13,
+    "industries": [
+      "Healthcare",
+      "Marketplace"
+    ],
+    "companies": [
+      "CodeCanvas",
+      "Learnly",
+      "DevForge",
+      "ShopCart"
+    ],
+    "skills": [
+      "Stakeholder Management",
+      "Facilitation",
+      "React",
+      "B2C",
+      "Journey Mapping",
+      "Product Strategy",
+      "HTML/CSS",
+      "WCAG",
+      "Design Systems"
+    ],
+    "resume_text": "Riley Walker \u2014 Product Manager (13+ years)\nSummary:\nProduct-focused designer with experience in Healthcare, Marketplace. Skilled in Stakeholder Management, Facilitation, React, B2C, Journey Mapping, Product Strategy.\nExperience:\n- CodeCanvas: Product Manager (1 yrs)\n  \u2022 Led end-to-end design for Billing Platform impacting conversion +8%.\n  \u2022 Mentored designers and established critique rituals and design operations.\n- Learnly: Product Manager (2 yrs)\n  \u2022 Conducted diary study with 22 users; translated insights into IA and interaction flows.\n  \u2022 Led end-to-end design for Integrations Hub impacting support tickets -30%.\n- DevForge: Product Manager (2 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 6 weeks.\nSkills:\nStakeholder Management, Facilitation, React, B2C, Journey Mapping, Product Strategy, HTML/CSS, WCAG, Design Systems"
+  },
+  {
+    "id": "cand_034",
+    "name": "Sam Singh",
+    "headline": "Principal Product Designer",
+    "location": "San Francisco, CA",
+    "years_experience": 13,
+    "industries": [
+      "E-commerce",
+      "Cybersecurity"
+    ],
+    "companies": [
+      "ShipRight",
+      "DevForge",
+      "FinPay",
+      "ShopCart"
+    ],
+    "skills": [
+      "Figma",
+      "Service Design",
+      "Workshop Leadership",
+      "Component Libraries",
+      "Journey Mapping",
+      "Design Ops",
+      "User Research",
+      "B2B SaaS",
+      "Quantitative Research",
+      "Web Design",
+      "HTML/CSS",
+      "Mobile Design",
+      "Qualitative Research",
+      "Data Visualization",
+      "Design Systems"
+    ],
+    "resume_text": "Sam Singh \u2014 Principal Product Designer (13+ years)\nSummary:\nProduct-focused designer with experience in E-commerce, Cybersecurity. Skilled in Figma, Service Design, Workshop Leadership, Component Libraries, Journey Mapping, Design Ops.\nExperience:\n- ShipRight: Principal Product Designer (1 yrs)\n  \u2022 Conducted usability testing with 12 users; translated insights into IA and interaction flows.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- DevForge: Principal Product Designer (1 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Conducted diary study with 7 users; translated insights into IA and interaction flows.\n- FinPay: Principal Product Designer (1 yrs)\n  \u2022 Led end-to-end design for Analytics Dashboard impacting support tickets -30%.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\nSkills:\nFigma, Service Design, Workshop Leadership, Component Libraries, Journey Mapping, Design Ops, User Research, B2B SaaS, Quantitative Research, Web Design, HTML/CSS, Mobile Design, Qualitative Research, Data Visualization, Design Systems"
+  },
+  {
+    "id": "cand_035",
+    "name": "Rowan Davis",
+    "headline": "Senior Interaction Designer",
+    "location": "San Francisco, CA",
+    "years_experience": 10,
+    "industries": [
+      "Enterprise SaaS",
+      "Cybersecurity"
+    ],
+    "companies": [
+      "FinPay",
+      "ClinicOS",
+      "AcmeCloud",
+      "SecureStack"
+    ],
+    "skills": [
+      "Design Ops",
+      "Information Architecture",
+      "HTML/CSS",
+      "Mobile Design",
+      "WCAG",
+      "Enterprise UX",
+      "Stakeholder Management",
+      "Usability Testing",
+      "Figma",
+      "Workshop Leadership",
+      "Interaction Design",
+      "Prototyping",
+      "Quantitative Research",
+      "Journey Mapping"
+    ],
+    "resume_text": "Rowan Davis \u2014 Senior Interaction Designer (10+ years)\nSummary:\nProduct-focused designer with experience in Enterprise SaaS, Cybersecurity. Skilled in Design Ops, Information Architecture, HTML/CSS, Mobile Design, WCAG, Enterprise UX.\nExperience:\n- FinPay: Senior Interaction Designer (1 yrs)\n  \u2022 Built and scaled a design system across 7 teams; improved consistency and velocity.\n  \u2022 Led end-to-end design for Admin Console impacting NPS +12.\n- ClinicOS: Senior Interaction Designer (2 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for healthcare scheduling.\n  \u2022 Conducted diary study with 20 users; translated insights into IA and interaction flows.\n- AcmeCloud: Senior Interaction Designer (2 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 5 weeks.\nSkills:\nDesign Ops, Information Architecture, HTML/CSS, Mobile Design, WCAG, Enterprise UX, Stakeholder Management, Usability Testing, Figma, Workshop Leadership, Interaction Design, Prototyping, Quantitative Research, Journey Mapping"
+  },
+  {
+    "id": "cand_036",
+    "name": "Jamie Clark",
+    "headline": "Product Design Manager",
+    "location": "New York, NY",
+    "years_experience": 12,
+    "industries": [
+      "Marketplace",
+      "E-commerce"
+    ],
+    "companies": [
+      "Learnly",
+      "RetailPulse",
+      "MarketHub",
+      "WorkFlowPro"
+    ],
+    "skills": [
+      "Web Design",
+      "0\u21921",
+      "Metrics",
+      "Enterprise UX",
+      "B2B SaaS",
+      "Workshop Leadership",
+      "User Research",
+      "Accessibility",
+      "Motion Design",
+      "WCAG"
+    ],
+    "resume_text": "Jamie Clark \u2014 Product Design Manager (12+ years)\nSummary:\nProduct-focused designer with experience in Marketplace, E-commerce. Skilled in Web Design, 0\u21921, Metrics, Enterprise UX, B2B SaaS, Workshop Leadership.\nExperience:\n- Learnly: Product Design Manager (2 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for developer experience.\n- RetailPulse: Product Design Manager (2 yrs)\n  \u2022 Designed self-serve onboarding for power-user customers; reduced time-to-task by 21%.\n  \u2022 Mentored designers and established critique rituals and design operations.\n- MarketHub: Product Design Manager (3 yrs)\n  \u2022 Led end-to-end design for Onboarding impacting NPS +12.\n  \u2022 Built and scaled a UI kit across 3 teams; improved consistency and velocity.\nSkills:\nWeb Design, 0\u21921, Metrics, Enterprise UX, B2B SaaS, Workshop Leadership, User Research, Accessibility, Motion Design, WCAG"
+  },
+  {
+    "id": "cand_037",
+    "name": "Alex Brown",
+    "headline": "Senior UX Designer",
+    "location": "San Francisco, CA",
+    "years_experience": 11,
+    "industries": [
+      "Healthcare",
+      "Enterprise SaaS"
+    ],
+    "companies": [
+      "RetailPulse",
+      "ShipRight",
+      "ClinicOS",
+      "AcmeCloud"
+    ],
+    "skills": [
+      "Facilitation",
+      "Figma",
+      "Information Architecture",
+      "WCAG",
+      "Qualitative Research",
+      "Metrics",
+      "Component Libraries",
+      "Design Systems",
+      "Wireframing",
+      "0\u21921",
+      "React",
+      "Stakeholder Management",
+      "A/B Testing"
+    ],
+    "resume_text": "Alex Brown \u2014 Senior UX Designer (11+ years)\nSummary:\nProduct-focused designer with experience in Healthcare, Enterprise SaaS. Skilled in Facilitation, Figma, Information Architecture, WCAG, Qualitative Research, Metrics.\nExperience:\n- RetailPulse: Senior UX Designer (1 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 10 weeks.\n- ShipRight: Senior UX Designer (2 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- ClinicOS: Senior UX Designer (3 yrs)\n  \u2022 Conducted usability testing with 23 users; translated insights into IA and interaction flows.\n  \u2022 Mentored designers and established critique rituals and design operations.\nSkills:\nFacilitation, Figma, Information Architecture, WCAG, Qualitative Research, Metrics, Component Libraries, Design Systems, Wireframing, 0\u21921, React, Stakeholder Management, A/B Testing"
+  },
+  {
+    "id": "cand_038",
+    "name": "Drew Wilson",
+    "headline": "Staff Product Designer",
+    "location": "Chicago, IL",
+    "years_experience": 6,
+    "industries": [
+      "Logistics",
+      "Consumer Social"
+    ],
+    "companies": [
+      "CodeCanvas",
+      "ShipRight",
+      "DataVista",
+      "ClinicOS"
+    ],
+    "skills": [
+      "Figma",
+      "Information Architecture",
+      "Workshop Leadership",
+      "Component Libraries",
+      "Design Systems",
+      "User Research",
+      "Enterprise UX",
+      "Facilitation",
+      "React",
+      "Quantitative Research",
+      "HTML/CSS",
+      "Wireframing",
+      "Interaction Design",
+      "Web Design"
+    ],
+    "resume_text": "Drew Wilson \u2014 Staff Product Designer (6+ years)\nSummary:\nProduct-focused designer with experience in Logistics, Consumer Social. Skilled in Figma, Information Architecture, Workshop Leadership, Component Libraries, Design Systems, User Research.\nExperience:\n- CodeCanvas: Staff Product Designer (1 yrs)\n  \u2022 Led end-to-end design for Mobile App impacting 50k MAUs.\n  \u2022 Designed audit logs for consumer customers; reduced time-to-task by 15%.\n- ShipRight: Staff Product Designer (1 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for marketplace trust & safety.\n- DataVista: Staff Product Designer (3 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Conducted heuristic evaluation with 9 users; translated insights into IA and interaction flows.\nSkills:\nFigma, Information Architecture, Workshop Leadership, Component Libraries, Design Systems, User Research, Enterprise UX, Facilitation, React, Quantitative Research, HTML/CSS, Wireframing, Interaction Design, Web Design"
+  },
+  {
+    "id": "cand_039",
+    "name": "Morgan Nguyen",
+    "headline": "Staff Product Designer",
+    "location": "Los Angeles, CA",
+    "years_experience": 5,
+    "industries": [
+      "Cybersecurity",
+      "Fintech"
+    ],
+    "companies": [
+      "Learnly",
+      "ShopCart",
+      "RetailPulse",
+      "WorkFlowPro"
+    ],
+    "skills": [
+      "Figma",
+      "HTML/CSS",
+      "Interaction Design",
+      "Workshop Leadership",
+      "Mobile Design",
+      "B2B SaaS",
+      "Facilitation",
+      "Component Libraries",
+      "A/B Testing",
+      "Growth",
+      "Usability Testing"
+    ],
+    "resume_text": "Morgan Nguyen \u2014 Staff Product Designer (5+ years)\nSummary:\nProduct-focused designer with experience in Cybersecurity, Fintech. Skilled in Figma, HTML/CSS, Interaction Design, Workshop Leadership, Mobile Design, B2B SaaS.\nExperience:\n- Learnly: Staff Product Designer (1 yrs)\n  \u2022 Designed role-based access controls for admin customers; reduced time-to-task by 45%.\n  \u2022 Designed audit logs for power-user customers; reduced time-to-task by 31%.\n- ShopCart: Staff Product Designer (3 yrs)\n  \u2022 Designed portfolio builder for admin customers; reduced time-to-task by 19%.\n  \u2022 Conducted customer interviews with 9 users; translated insights into IA and interaction flows.\n- RetailPulse: Staff Product Designer (2 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Mentored designers and established critique rituals and design operations.\nSkills:\nFigma, HTML/CSS, Interaction Design, Workshop Leadership, Mobile Design, B2B SaaS, Facilitation, Component Libraries, A/B Testing, Growth, Usability Testing"
+  },
+  {
+    "id": "cand_040",
+    "name": "Finley Johnson",
+    "headline": "UX Engineer",
+    "location": "Remote, US",
+    "years_experience": 12,
+    "industries": [
+      "E-commerce",
+      "Marketplace"
+    ],
+    "companies": [
+      "HealthBridge",
+      "RetailPulse",
+      "Learnly",
+      "ShopCart"
+    ],
+    "skills": [
+      "Quantitative Research",
+      "Design Ops",
+      "Growth",
+      "Web Design",
+      "0\u21921",
+      "Qualitative Research",
+      "Interaction Design",
+      "B2B SaaS",
+      "User Research",
+      "Wireframing",
+      "Design Systems"
+    ],
+    "resume_text": "Finley Johnson \u2014 UX Engineer (12+ years)\nSummary:\nProduct-focused designer with experience in E-commerce, Marketplace. Skilled in Quantitative Research, Design Ops, Growth, Web Design, 0\u21921, Qualitative Research.\nExperience:\n- HealthBridge: UX Engineer (3 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for healthcare scheduling.\n  \u2022 Designed audit logs for admin customers; reduced time-to-task by 15%.\n- RetailPulse: UX Engineer (2 yrs)\n  \u2022 Designed enterprise search for enterprise customers; reduced time-to-task by 18%.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- Learnly: UX Engineer (1 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\nSkills:\nQuantitative Research, Design Ops, Growth, Web Design, 0\u21921, Qualitative Research, Interaction Design, B2B SaaS, User Research, Wireframing, Design Systems"
+  },
+  {
+    "id": "cand_041",
+    "name": "Jordan Lewis",
+    "headline": "Design Lead",
+    "location": "San Francisco, CA",
+    "years_experience": 8,
+    "industries": [
+      "Consumer Social",
+      "Edtech"
+    ],
+    "companies": [
+      "FinPay",
+      "DataVista",
+      "ShopCart",
+      "Learnly"
+    ],
+    "skills": [
+      "Web Design",
+      "Product Strategy",
+      "Data Visualization",
+      "Facilitation",
+      "Stakeholder Management",
+      "Enterprise UX",
+      "Prototyping",
+      "HTML/CSS",
+      "Interaction Design",
+      "React",
+      "Wireframing",
+      "B2B SaaS",
+      "A/B Testing",
+      "Design Systems"
+    ],
+    "resume_text": "Jordan Lewis \u2014 Design Lead (8+ years)\nSummary:\nProduct-focused designer with experience in Consumer Social, Edtech. Skilled in Web Design, Product Strategy, Data Visualization, Facilitation, Stakeholder Management, Enterprise UX.\nExperience:\n- FinPay: Design Lead (1 yrs)\n  \u2022 Built and scaled a component library across 9 teams; improved consistency and velocity.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- DataVista: Design Lead (3 yrs)\n  \u2022 Led end-to-end design for Mobile App impacting conversion +8%.\n  \u2022 Built and scaled a design system across 10 teams; improved consistency and velocity.\n- ShopCart: Design Lead (3 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for healthcare scheduling.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\nSkills:\nWeb Design, Product Strategy, Data Visualization, Facilitation, Stakeholder Management, Enterprise UX, Prototyping, HTML/CSS, Interaction Design, React, Wireframing, B2B SaaS, A/B Testing, Design Systems"
+  },
+  {
+    "id": "cand_042",
+    "name": "Sam Chen",
+    "headline": "UX Designer",
+    "location": "Boston, MA",
+    "years_experience": 9,
+    "industries": [
+      "Edtech",
+      "E-commerce"
+    ],
+    "companies": [
+      "SecureStack",
+      "WorkFlowPro",
+      "MarketHub",
+      "DataVista"
+    ],
+    "skills": [
+      "Growth",
+      "Stakeholder Management",
+      "Information Architecture",
+      "B2B SaaS",
+      "Figma",
+      "Quantitative Research",
+      "Mobile Design",
+      "Facilitation",
+      "HTML/CSS",
+      "Service Design",
+      "Workshop Leadership",
+      "0\u21921",
+      "Web Design",
+      "Qualitative Research",
+      "Design Systems"
+    ],
+    "resume_text": "Sam Chen \u2014 UX Designer (9+ years)\nSummary:\nProduct-focused designer with experience in Edtech, E-commerce. Skilled in Growth, Stakeholder Management, Information Architecture, B2B SaaS, Figma, Quantitative Research.\nExperience:\n- SecureStack: UX Designer (1 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Conducted heuristic evaluation with 12 users; translated insights into IA and interaction flows.\n- WorkFlowPro: UX Designer (3 yrs)\n  \u2022 Built and scaled a design system across 10 teams; improved consistency and velocity.\n  \u2022 Conducted usability testing with 20 users; translated insights into IA and interaction flows.\n- MarketHub: UX Designer (2 yrs)\n  \u2022 Conducted usability testing with 10 users; translated insights into IA and interaction flows.\n  \u2022 Conducted contextual inquiry with 16 users; translated insights into IA and interaction flows.\nSkills:\nGrowth, Stakeholder Management, Information Architecture, B2B SaaS, Figma, Quantitative Research, Mobile Design, Facilitation, HTML/CSS, Service Design, Workshop Leadership, 0\u21921, Web Design, Qualitative Research, Design Systems"
+  },
+  {
+    "id": "cand_043",
+    "name": "Jordan Singh",
+    "headline": "Design Lead",
+    "location": "Remote, US",
+    "years_experience": 5,
+    "industries": [
+      "Enterprise SaaS",
+      "Edtech"
+    ],
+    "companies": [
+      "FinPay",
+      "DataVista",
+      "ShopCart",
+      "RetailPulse"
+    ],
+    "skills": [
+      "B2C",
+      "React",
+      "Service Design",
+      "B2B SaaS",
+      "Component Libraries",
+      "Wireframing",
+      "Data Visualization",
+      "WCAG",
+      "Workshop Leadership",
+      "Design Systems"
+    ],
+    "resume_text": "Jordan Singh \u2014 Design Lead (5+ years)\nSummary:\nProduct-focused designer with experience in Enterprise SaaS, Edtech. Skilled in B2C, React, Service Design, B2B SaaS, Component Libraries, Wireframing.\nExperience:\n- FinPay: Design Lead (3 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Mentored designers and established critique rituals and design operations.\n- DataVista: Design Lead (2 yrs)\n  \u2022 Conducted contextual inquiry with 20 users; translated insights into IA and interaction flows.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for B2B SaaS.\n- ShopCart: Design Lead (1 yrs)\n  \u2022 Led end-to-end design for Admin Console impacting conversion +8%.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\nSkills:\nB2C, React, Service Design, B2B SaaS, Component Libraries, Wireframing, Data Visualization, WCAG, Workshop Leadership, Design Systems"
+  },
+  {
+    "id": "cand_044",
+    "name": "Avery Nguyen",
+    "headline": "Lead Product Designer",
+    "location": "Remote, US",
+    "years_experience": 10,
+    "industries": [
+      "Marketplace",
+      "E-commerce"
+    ],
+    "companies": [
+      "HealthBridge",
+      "ShopCart",
+      "WorkFlowPro",
+      "MarketHub"
+    ],
+    "skills": [
+      "Interaction Design",
+      "Facilitation",
+      "Service Design",
+      "Wireframing",
+      "B2C",
+      "Web Design",
+      "Mobile Design",
+      "Figma",
+      "Growth",
+      "Prototyping",
+      "HTML/CSS",
+      "Information Architecture",
+      "Design Systems"
+    ],
+    "resume_text": "Avery Nguyen \u2014 Lead Product Designer (10+ years)\nSummary:\nProduct-focused designer with experience in Marketplace, E-commerce. Skilled in Interaction Design, Facilitation, Service Design, Wireframing, B2C, Web Design.\nExperience:\n- HealthBridge: Lead Product Designer (3 yrs)\n  \u2022 Conducted diary study with 12 users; translated insights into IA and interaction flows.\n  \u2022 Designed self-serve onboarding for power-user customers; reduced time-to-task by 23%.\n- ShopCart: Lead Product Designer (1 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n- WorkFlowPro: Lead Product Designer (1 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Led end-to-end design for Reporting Suite impacting conversion +8%.\nSkills:\nInteraction Design, Facilitation, Service Design, Wireframing, B2C, Web Design, Mobile Design, Figma, Growth, Prototyping, HTML/CSS, Information Architecture, Design Systems"
+  },
+  {
+    "id": "cand_045",
+    "name": "Taylor Davis",
+    "headline": "UX Researcher",
+    "location": "Denver, CO",
+    "years_experience": 5,
+    "industries": [
+      "Marketplace",
+      "Developer Tools"
+    ],
+    "companies": [
+      "WorkFlowPro",
+      "SocialLoop",
+      "MarketHub",
+      "DataVista"
+    ],
+    "skills": [
+      "Journey Mapping",
+      "Prototyping",
+      "Wireframing",
+      "Product Strategy",
+      "Design Ops",
+      "Accessibility",
+      "Figma",
+      "Component Libraries",
+      "Service Design",
+      "Workshop Leadership",
+      "Web Design",
+      "B2C",
+      "Data Visualization",
+      "Design Systems"
+    ],
+    "resume_text": "Taylor Davis \u2014 UX Researcher (5+ years)\nSummary:\nProduct-focused designer with experience in Marketplace, Developer Tools. Skilled in Journey Mapping, Prototyping, Wireframing, Product Strategy, Design Ops, Accessibility.\nExperience:\n- WorkFlowPro: UX Researcher (3 yrs)\n  \u2022 Built and scaled a design system across 6 teams; improved consistency and velocity.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 8 weeks.\n- SocialLoop: UX Researcher (2 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Conducted usability testing with 15 users; translated insights into IA and interaction flows.\n- MarketHub: UX Researcher (3 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for marketplace trust & safety.\nSkills:\nJourney Mapping, Prototyping, Wireframing, Product Strategy, Design Ops, Accessibility, Figma, Component Libraries, Service Design, Workshop Leadership, Web Design, B2C, Data Visualization, Design Systems"
+  },
+  {
+    "id": "cand_046",
+    "name": "Emerson Brown",
+    "headline": "Product Manager",
+    "location": "Boston, MA",
+    "years_experience": 5,
+    "industries": [
+      "Fintech",
+      "Marketplace"
+    ],
+    "companies": [
+      "WorkFlowPro",
+      "RetailPulse",
+      "ClinicOS",
+      "MarketHub"
+    ],
+    "skills": [
+      "Design Systems",
+      "Wireframing",
+      "Metrics",
+      "B2C",
+      "Usability Testing",
+      "Interaction Design",
+      "Service Design",
+      "Web Design",
+      "Workshop Leadership",
+      "Prototyping",
+      "HTML/CSS",
+      "Motion Design"
+    ],
+    "resume_text": "Emerson Brown \u2014 Product Manager (5+ years)\nSummary:\nProduct-focused designer with experience in Fintech, Marketplace. Skilled in Design Systems, Wireframing, Metrics, B2C, Usability Testing, Interaction Design.\nExperience:\n- WorkFlowPro: Product Manager (3 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 8 weeks.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n- RetailPulse: Product Manager (3 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 6 weeks.\n  \u2022 Led end-to-end design for Mobile App impacting $20M ARR pipeline.\n- ClinicOS: Product Manager (1 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 6 weeks.\n  \u2022 Mentored designers and established critique rituals and design operations.\nSkills:\nDesign Systems, Wireframing, Metrics, B2C, Usability Testing, Interaction Design, Service Design, Web Design, Workshop Leadership, Prototyping, HTML/CSS, Motion Design"
+  },
+  {
+    "id": "cand_047",
+    "name": "Riley Chen",
+    "headline": "UX Engineer",
+    "location": "Remote, Canada",
+    "years_experience": 3,
+    "industries": [
+      "Cybersecurity",
+      "Logistics"
+    ],
+    "companies": [
+      "FinPay",
+      "DataVista",
+      "DevForge",
+      "Learnly"
+    ],
+    "skills": [
+      "Motion Design",
+      "Component Libraries",
+      "Quantitative Research",
+      "Design Ops",
+      "B2C",
+      "Prototyping",
+      "Accessibility",
+      "0\u21921",
+      "Information Architecture",
+      "Stakeholder Management",
+      "Design Systems"
+    ],
+    "resume_text": "Riley Chen \u2014 UX Engineer (3+ years)\nSummary:\nProduct-focused designer with experience in Cybersecurity, Logistics. Skilled in Motion Design, Component Libraries, Quantitative Research, Design Ops, B2C, Prototyping.\nExperience:\n- FinPay: UX Engineer (2 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for marketplace trust & safety.\n- DataVista: UX Engineer (2 yrs)\n  \u2022 Built and scaled a design system across 3 teams; improved consistency and velocity.\n  \u2022 Conducted usability testing with 15 users; translated insights into IA and interaction flows.\n- DevForge: UX Engineer (2 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\nSkills:\nMotion Design, Component Libraries, Quantitative Research, Design Ops, B2C, Prototyping, Accessibility, 0\u21921, Information Architecture, Stakeholder Management, Design Systems"
+  },
+  {
+    "id": "cand_048",
+    "name": "Casey Kim",
+    "headline": "UX Designer",
+    "location": "Seattle, WA",
+    "years_experience": 13,
+    "industries": [
+      "Developer Tools",
+      "Fintech"
+    ],
+    "companies": [
+      "ClinicOS",
+      "SocialLoop",
+      "RetailPulse",
+      "MarketHub"
+    ],
+    "skills": [
+      "Interaction Design",
+      "Web Design",
+      "A/B Testing",
+      "Figma",
+      "Component Libraries",
+      "Product Strategy",
+      "Facilitation",
+      "React",
+      "Accessibility",
+      "B2B SaaS",
+      "Metrics",
+      "Enterprise UX"
+    ],
+    "resume_text": "Casey Kim \u2014 UX Designer (13+ years)\nSummary:\nProduct-focused designer with experience in Developer Tools, Fintech. Skilled in Interaction Design, Web Design, A/B Testing, Figma, Component Libraries, Product Strategy.\nExperience:\n- ClinicOS: UX Designer (2 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Built and scaled a design system across 10 teams; improved consistency and velocity.\n- SocialLoop: UX Designer (3 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Mentored designers and established critique rituals and design operations.\n- RetailPulse: UX Designer (3 yrs)\n  \u2022 Designed self-serve onboarding for admin customers; reduced time-to-task by 34%.\n  \u2022 Mentored designers and established critique rituals and design operations.\nSkills:\nInteraction Design, Web Design, A/B Testing, Figma, Component Libraries, Product Strategy, Facilitation, React, Accessibility, B2B SaaS, Metrics, Enterprise UX"
+  },
+  {
+    "id": "cand_049",
+    "name": "Hayden Kim",
+    "headline": "Design Lead",
+    "location": "Remote, Canada",
+    "years_experience": 10,
+    "industries": [
+      "Marketplace",
+      "Enterprise SaaS"
+    ],
+    "companies": [
+      "SecureStack",
+      "ClinicOS",
+      "ShopCart",
+      "WorkFlowPro"
+    ],
+    "skills": [
+      "React",
+      "Workshop Leadership",
+      "Stakeholder Management",
+      "Information Architecture",
+      "Usability Testing",
+      "Wireframing",
+      "B2C",
+      "Accessibility",
+      "Motion Design",
+      "Qualitative Research",
+      "User Research"
+    ],
+    "resume_text": "Hayden Kim \u2014 Design Lead (10+ years)\nSummary:\nProduct-focused designer with experience in Marketplace, Enterprise SaaS. Skilled in React, Workshop Leadership, Stakeholder Management, Information Architecture, Usability Testing, Wireframing.\nExperience:\n- SecureStack: Design Lead (3 yrs)\n  \u2022 Conducted usability testing with 25 users; translated insights into IA and interaction flows.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 5 weeks.\n- ClinicOS: Design Lead (1 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for marketplace trust & safety.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- ShopCart: Design Lead (2 yrs)\n  \u2022 Designed portfolio builder for SMB customers; reduced time-to-task by 37%.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for B2B SaaS.\nSkills:\nReact, Workshop Leadership, Stakeholder Management, Information Architecture, Usability Testing, Wireframing, B2C, Accessibility, Motion Design, Qualitative Research, User Research"
+  },
+  {
+    "id": "cand_050",
+    "name": "Taylor Singh",
+    "headline": "UX/UI Designer",
+    "location": "Los Angeles, CA",
+    "years_experience": 12,
+    "industries": [
+      "E-commerce",
+      "Cybersecurity"
+    ],
+    "companies": [
+      "SecureStack",
+      "SocialLoop",
+      "RetailPulse",
+      "DataVista"
+    ],
+    "skills": [
+      "Figma",
+      "Data Visualization",
+      "Design Systems",
+      "Interaction Design",
+      "Information Architecture",
+      "HTML/CSS",
+      "React",
+      "Usability Testing",
+      "Enterprise UX",
+      "Web Design",
+      "B2B SaaS"
+    ],
+    "resume_text": "Taylor Singh \u2014 UX/UI Designer (12+ years)\nSummary:\nProduct-focused designer with experience in E-commerce, Cybersecurity. Skilled in Figma, Data Visualization, Design Systems, Interaction Design, Information Architecture, HTML/CSS.\nExperience:\n- SecureStack: UX/UI Designer (3 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Mentored designers and established critique rituals and design operations.\n- SocialLoop: UX/UI Designer (1 yrs)\n  \u2022 Built and scaled a design system across 10 teams; improved consistency and velocity.\n  \u2022 Designed enterprise search for SMB customers; reduced time-to-task by 43%.\n- RetailPulse: UX/UI Designer (3 yrs)\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n  \u2022 Built and scaled a UI kit across 7 teams; improved consistency and velocity.\nSkills:\nFigma, Data Visualization, Design Systems, Interaction Design, Information Architecture, HTML/CSS, React, Usability Testing, Enterprise UX, Web Design, B2B SaaS"
+  },
+  {
+    "id": "cand_051",
+    "name": "Devon Brown",
+    "headline": "Product Designer",
+    "location": "Seattle, WA",
+    "years_experience": 14,
+    "industries": [
+      "Developer Tools",
+      "Consumer Social"
+    ],
+    "companies": [
+      "ClinicOS",
+      "DevForge",
+      "HealthBridge",
+      "SecureStack"
+    ],
+    "skills": [
+      "Figma",
+      "Interaction Design",
+      "Stakeholder Management",
+      "User Research",
+      "Mobile Design",
+      "Growth",
+      "HTML/CSS",
+      "Workshop Leadership",
+      "Usability Testing",
+      "Qualitative Research",
+      "Journey Mapping",
+      "Motion Design",
+      "Component Libraries",
+      "Design Systems"
+    ],
+    "resume_text": "Devon Brown \u2014 Product Designer (14+ years)\nSummary:\nProduct-focused designer with experience in Developer Tools, Consumer Social. Skilled in Figma, Interaction Design, Stakeholder Management, User Research, Mobile Design, Growth.\nExperience:\n- ClinicOS: Product Designer (3 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 8 weeks.\n- DevForge: Product Designer (2 yrs)\n  \u2022 Designed self-serve onboarding for SMB customers; reduced time-to-task by 38%.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- HealthBridge: Product Designer (2 yrs)\n  \u2022 Led end-to-end design for Analytics Dashboard impacting NPS +12.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\nSkills:\nFigma, Interaction Design, Stakeholder Management, User Research, Mobile Design, Growth, HTML/CSS, Workshop Leadership, Usability Testing, Qualitative Research, Journey Mapping, Motion Design, Component Libraries, Design Systems"
+  },
+  {
+    "id": "cand_052",
+    "name": "Jamie Brown",
+    "headline": "Senior UX Designer",
+    "location": "San Francisco, CA",
+    "years_experience": 15,
+    "industries": [
+      "Developer Tools",
+      "Enterprise SaaS"
+    ],
+    "companies": [
+      "FinPay",
+      "WorkFlowPro",
+      "ShopCart",
+      "DataVista"
+    ],
+    "skills": [
+      "Figma",
+      "Metrics",
+      "Design Ops",
+      "Usability Testing",
+      "B2C",
+      "Stakeholder Management",
+      "Service Design",
+      "Journey Mapping",
+      "Workshop Leadership",
+      "A/B Testing",
+      "Quantitative Research",
+      "Accessibility",
+      "React",
+      "Design Systems"
+    ],
+    "resume_text": "Jamie Brown \u2014 Senior UX Designer (15+ years)\nSummary:\nProduct-focused designer with experience in Developer Tools, Enterprise SaaS. Skilled in Figma, Metrics, Design Ops, Usability Testing, B2C, Stakeholder Management.\nExperience:\n- FinPay: Senior UX Designer (2 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Led end-to-end design for Billing Platform impacting NPS +12.\n- WorkFlowPro: Senior UX Designer (2 yrs)\n  \u2022 Designed checkout experience for consumer customers; reduced time-to-task by 23%.\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 5 weeks.\n- ShopCart: Senior UX Designer (1 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Mentored designers and established critique rituals and design operations.\nSkills:\nFigma, Metrics, Design Ops, Usability Testing, B2C, Stakeholder Management, Service Design, Journey Mapping, Workshop Leadership, A/B Testing, Quantitative Research, Accessibility, React, Design Systems"
+  },
+  {
+    "id": "cand_053",
+    "name": "Casey Davis",
+    "headline": "Visual Designer",
+    "location": "Remote, US",
+    "years_experience": 14,
+    "industries": [
+      "Enterprise SaaS",
+      "E-commerce"
+    ],
+    "companies": [
+      "DataVista",
+      "ShopCart",
+      "RetailPulse",
+      "ShipRight"
+    ],
+    "skills": [
+      "Figma",
+      "WCAG",
+      "Growth",
+      "Workshop Leadership",
+      "Usability Testing",
+      "Metrics",
+      "Interaction Design",
+      "Enterprise UX",
+      "B2C",
+      "Accessibility"
+    ],
+    "resume_text": "Casey Davis \u2014 Visual Designer (14+ years)\nSummary:\nProduct-focused designer with experience in Enterprise SaaS, E-commerce. Skilled in Figma, WCAG, Growth, Workshop Leadership, Usability Testing, Metrics.\nExperience:\n- DataVista: Visual Designer (2 yrs)\n  \u2022 Conducted heuristic evaluation with 17 users; translated insights into IA and interaction flows.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- ShopCart: Visual Designer (1 yrs)\n  \u2022 Conducted usability testing with 14 users; translated insights into IA and interaction flows.\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n- RetailPulse: Visual Designer (3 yrs)\n  \u2022 Led end-to-end design for Analytics Dashboard impacting conversion +8%.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for B2B SaaS.\nSkills:\nFigma, WCAG, Growth, Workshop Leadership, Usability Testing, Metrics, Interaction Design, Enterprise UX, B2C, Accessibility"
+  },
+  {
+    "id": "cand_054",
+    "name": "Reese Wang",
+    "headline": "Lead Product Designer",
+    "location": "San Francisco, CA",
+    "years_experience": 11,
+    "industries": [
+      "Edtech",
+      "Healthcare"
+    ],
+    "companies": [
+      "ShipRight",
+      "ClinicOS",
+      "Learnly",
+      "WorkFlowPro"
+    ],
+    "skills": [
+      "Wireframing",
+      "Figma",
+      "Facilitation",
+      "0\u21921",
+      "Workshop Leadership",
+      "Component Libraries",
+      "Journey Mapping",
+      "Mobile Design",
+      "Quantitative Research",
+      "Interaction Design",
+      "Qualitative Research",
+      "A/B Testing",
+      "Stakeholder Management",
+      "Design Systems"
+    ],
+    "resume_text": "Reese Wang \u2014 Lead Product Designer (11+ years)\nSummary:\nProduct-focused designer with experience in Edtech, Healthcare. Skilled in Wireframing, Figma, Facilitation, 0\u21921, Workshop Leadership, Component Libraries.\nExperience:\n- ShipRight: Lead Product Designer (1 yrs)\n  \u2022 Facilitated cross-functional workshops and stakeholder alignment with execs.\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for logistics ops.\n- ClinicOS: Lead Product Designer (2 yrs)\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n  \u2022 Designed checkout experience for admin customers; reduced time-to-task by 11%.\n- Learnly: Lead Product Designer (1 yrs)\n  \u2022 Conducted heuristic evaluation with 21 users; translated insights into IA and interaction flows.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\nSkills:\nWireframing, Figma, Facilitation, 0\u21921, Workshop Leadership, Component Libraries, Journey Mapping, Mobile Design, Quantitative Research, Interaction Design, Qualitative Research, A/B Testing, Stakeholder Management, Design Systems"
+  },
+  {
+    "id": "cand_055",
+    "name": "Skyler Martinez",
+    "headline": "Product Designer",
+    "location": "Denver, CO",
+    "years_experience": 12,
+    "industries": [
+      "Fintech",
+      "Enterprise SaaS"
+    ],
+    "companies": [
+      "CodeCanvas",
+      "DevForge",
+      "FinPay",
+      "RetailPulse"
+    ],
+    "skills": [
+      "Product Strategy",
+      "Growth",
+      "A/B Testing",
+      "Web Design",
+      "Workshop Leadership",
+      "Interaction Design",
+      "B2B SaaS",
+      "Component Libraries",
+      "Prototyping",
+      "Design Ops",
+      "Data Visualization",
+      "Usability Testing",
+      "Figma",
+      "Enterprise UX"
+    ],
+    "resume_text": "Skyler Martinez \u2014 Product Designer (12+ years)\nSummary:\nProduct-focused designer with experience in Fintech, Enterprise SaaS. Skilled in Product Strategy, Growth, A/B Testing, Web Design, Workshop Leadership, Interaction Design.\nExperience:\n- CodeCanvas: Product Designer (1 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for marketplace trust & safety.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n- DevForge: Product Designer (3 yrs)\n  \u2022 Designed API documentation UX for SMB customers; reduced time-to-task by 30%.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- FinPay: Product Designer (2 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 8 weeks.\n  \u2022 Built and scaled a design system across 9 teams; improved consistency and velocity.\nSkills:\nProduct Strategy, Growth, A/B Testing, Web Design, Workshop Leadership, Interaction Design, B2B SaaS, Component Libraries, Prototyping, Design Ops, Data Visualization, Usability Testing, Figma, Enterprise UX"
+  },
+  {
+    "id": "cand_056",
+    "name": "Hayden Young",
+    "headline": "UX/UI Designer",
+    "location": "Boston, MA",
+    "years_experience": 8,
+    "industries": [
+      "Fintech",
+      "Developer Tools"
+    ],
+    "companies": [
+      "RetailPulse",
+      "MarketHub",
+      "DataVista",
+      "ShopCart"
+    ],
+    "skills": [
+      "Figma",
+      "Quantitative Research",
+      "Design Ops",
+      "Design Systems",
+      "Workshop Leadership",
+      "A/B Testing",
+      "Motion Design",
+      "B2C",
+      "React",
+      "Wireframing"
+    ],
+    "resume_text": "Hayden Young \u2014 UX/UI Designer (8+ years)\nSummary:\nProduct-focused designer with experience in Fintech, Developer Tools. Skilled in Figma, Quantitative Research, Design Ops, Design Systems, Workshop Leadership, A/B Testing.\nExperience:\n- RetailPulse: UX/UI Designer (3 yrs)\n  \u2022 Conducted usability testing with 25 users; translated insights into IA and interaction flows.\n  \u2022 Led end-to-end design for Integrations Hub impacting support tickets -30%.\n- MarketHub: UX/UI Designer (1 yrs)\n  \u2022 Conducted usability testing with 9 users; translated insights into IA and interaction flows.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\n- DataVista: UX/UI Designer (1 yrs)\n  \u2022 Designed enterprise search for consumer customers; reduced time-to-task by 31%.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\nSkills:\nFigma, Quantitative Research, Design Ops, Design Systems, Workshop Leadership, A/B Testing, Motion Design, B2C, React, Wireframing"
+  },
+  {
+    "id": "cand_057",
+    "name": "Sam Garcia",
+    "headline": "Visual Designer",
+    "location": "New York, NY",
+    "years_experience": 10,
+    "industries": [
+      "Consumer Social",
+      "Fintech"
+    ],
+    "companies": [
+      "RetailPulse",
+      "DataVista",
+      "SecureStack",
+      "SocialLoop"
+    ],
+    "skills": [
+      "Figma",
+      "React",
+      "Enterprise UX",
+      "Design Ops",
+      "Service Design",
+      "Quantitative Research",
+      "A/B Testing",
+      "Metrics"
+    ],
+    "resume_text": "Sam Garcia \u2014 Visual Designer (10+ years)\nSummary:\nProduct-focused designer with experience in Consumer Social, Fintech. Skilled in Figma, React, Enterprise UX, Design Ops, Service Design, Quantitative Research.\nExperience:\n- RetailPulse: Visual Designer (2 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for B2B SaaS.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n- DataVista: Visual Designer (1 yrs)\n  \u2022 Conducted customer interviews with 20 users; translated insights into IA and interaction flows.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n- SecureStack: Visual Designer (1 yrs)\n  \u2022 Conducted diary study with 22 users; translated insights into IA and interaction flows.\n  \u2022 Built and scaled a UI kit across 9 teams; improved consistency and velocity.\nSkills:\nFigma, React, Enterprise UX, Design Ops, Service Design, Quantitative Research, A/B Testing, Metrics"
+  },
+  {
+    "id": "cand_058",
+    "name": "Cameron Robinson",
+    "headline": "Senior Interaction Designer",
+    "location": "Chicago, IL",
+    "years_experience": 9,
+    "industries": [
+      "Marketplace",
+      "Healthcare"
+    ],
+    "companies": [
+      "FinPay",
+      "SecureStack",
+      "DataVista",
+      "SocialLoop"
+    ],
+    "skills": [
+      "A/B Testing",
+      "Facilitation",
+      "Stakeholder Management",
+      "Figma",
+      "Usability Testing",
+      "Motion Design",
+      "Service Design",
+      "User Research",
+      "Journey Mapping",
+      "Prototyping",
+      "B2B SaaS",
+      "Qualitative Research"
+    ],
+    "resume_text": "Cameron Robinson \u2014 Senior Interaction Designer (9+ years)\nSummary:\nProduct-focused designer with experience in Marketplace, Healthcare. Skilled in A/B Testing, Facilitation, Stakeholder Management, Figma, Usability Testing, Motion Design.\nExperience:\n- FinPay: Senior Interaction Designer (1 yrs)\n  \u2022 Designed role-based access controls for enterprise customers; reduced time-to-task by 28%.\n  \u2022 Created data visualization patterns and dashboards for enterprise analytics.\n- SecureStack: Senior Interaction Designer (2 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 11 weeks.\n  \u2022 Conducted customer interviews with 10 users; translated insights into IA and interaction flows.\n- DataVista: Senior Interaction Designer (2 yrs)\n  \u2022 Conducted customer interviews with 25 users; translated insights into IA and interaction flows.\n  \u2022 Conducted contextual inquiry with 6 users; translated insights into IA and interaction flows.\nSkills:\nA/B Testing, Facilitation, Stakeholder Management, Figma, Usability Testing, Motion Design, Service Design, User Research, Journey Mapping, Prototyping, B2B SaaS, Qualitative Research"
+  },
+  {
+    "id": "cand_059",
+    "name": "Cameron Johnson",
+    "headline": "Product Manager",
+    "location": "Remote, US",
+    "years_experience": 8,
+    "industries": [
+      "Logistics",
+      "E-commerce"
+    ],
+    "companies": [
+      "RetailPulse",
+      "DataVista",
+      "ClinicOS",
+      "AcmeCloud"
+    ],
+    "skills": [
+      "Stakeholder Management",
+      "Component Libraries",
+      "Wireframing",
+      "HTML/CSS",
+      "React",
+      "A/B Testing",
+      "Accessibility",
+      "Usability Testing",
+      "Interaction Design",
+      "Design Systems"
+    ],
+    "resume_text": "Cameron Johnson \u2014 Product Manager (8+ years)\nSummary:\nProduct-focused designer with experience in Logistics, E-commerce. Skilled in Stakeholder Management, Component Libraries, Wireframing, HTML/CSS, React, A/B Testing.\nExperience:\n- RetailPulse: Product Manager (3 yrs)\n  \u2022 Partnered with PM/Eng to define product strategy and roadmap for developer experience.\n  \u2022 Led end-to-end design for Design System impacting $20M ARR pipeline.\n- DataVista: Product Manager (3 yrs)\n  \u2022 Conducted usability testing with 16 users; translated insights into IA and interaction flows.\n  \u2022 Built and scaled a UI kit across 3 teams; improved consistency and velocity.\n- ClinicOS: Product Manager (3 yrs)\n  \u2022 Mentored designers and established critique rituals and design operations.\n  \u2022 Improved accessibility to WCAG standards and implemented design QA processes.\nSkills:\nStakeholder Management, Component Libraries, Wireframing, HTML/CSS, React, A/B Testing, Accessibility, Usability Testing, Interaction Design, Design Systems"
+  },
+  {
+    "id": "cand_060",
+    "name": "Hayden Allen",
+    "headline": "Design Lead",
+    "location": "Austin, TX",
+    "years_experience": 3,
+    "industries": [
+      "Consumer Social",
+      "Enterprise SaaS"
+    ],
+    "companies": [
+      "ShopCart",
+      "Learnly",
+      "WorkFlowPro",
+      "ShipRight"
+    ],
+    "skills": [
+      "B2C",
+      "HTML/CSS",
+      "Growth",
+      "Accessibility",
+      "Product Strategy",
+      "Quantitative Research",
+      "Enterprise UX",
+      "Component Libraries",
+      "Journey Mapping",
+      "Usability Testing",
+      "Interaction Design"
+    ],
+    "resume_text": "Hayden Allen \u2014 Design Lead (3+ years)\nSummary:\nProduct-focused designer with experience in Consumer Social, Enterprise SaaS. Skilled in B2C, HTML/CSS, Growth, Accessibility, Product Strategy, Quantitative Research.\nExperience:\n- ShopCart: Design Lead (1 yrs)\n  \u2022 Owned 0\u21921 discovery and prototyping; shipped MVP in 12 weeks.\n  \u2022 Led end-to-end design for Onboarding impacting conversion +8%.\n- Learnly: Design Lead (1 yrs)\n  \u2022 Conducted heuristic evaluation with 10 users; translated insights into IA and interaction flows.\n  \u2022 Led end-to-end design for Workflow Automation impacting $20M ARR pipeline.\n- WorkFlowPro: Design Lead (1 yrs)\n  \u2022 Built and scaled a UI kit across 5 teams; improved consistency and velocity.\n  \u2022 Conducted heuristic evaluation with 25 users; translated insights into IA and interaction flows.\nSkills:\nB2C, HTML/CSS, Growth, Accessibility, Product Strategy, Quantitative Research, Enterprise UX, Component Libraries, Journey Mapping, Usability Testing, Interaction Design"
+  }
+]
